@@ -4,6 +4,9 @@ NVIDIA TensorRT compiler backend for TensorPlay. Installing the package
 registers a backend in the `tensorplay_compiler_backends` entry-point group, so
 the name `tensorrt` becomes available to the TensorPlay compiler:
 
+This manual is also published at <https://www.tensorplay.cn/docs/backends/tensorrt/>,
+beside the core reference.
+
 ```python
 import tensorplay as tp
 
